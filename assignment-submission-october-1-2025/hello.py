@@ -1,1 +1,1 @@
-print("first assignment folder october 1st");
+print("first assignment folder ");
